@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.js": "/static/js/main.e60cb36c.js",
-    "index.html": "/index.html",
-    "main.e60cb36c.js.map": "/static/js/main.e60cb36c.js.map"
+    "main.js": "/pb2026-app/static/js/main.fd865728.js",
+    "index.html": "/pb2026-app/index.html",
+    "main.fd865728.js.map": "/pb2026-app/static/js/main.fd865728.js.map"
   },
   "entrypoints": [
-    "static/js/main.e60cb36c.js"
+    "static/js/main.fd865728.js"
   ]
 }
